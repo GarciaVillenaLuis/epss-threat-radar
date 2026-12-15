@@ -1,17 +1,17 @@
 {
-  "last_assessment_utc": "2026-12-15T07:30:24.366Z",
+  "last_assessment_utc": "2026-12-15T07:30:39.294Z",
   "epss_model_version": "v2024.03.01",
   "high_risk_threshold": 0.75,
   "critical_cves_flagged": [
     {
       "cve": "CVE-2024-3400",
-      "epss_score": "0.968",
+      "epss_score": "0.966",
       "percentile": 0.999,
       "remediation_priority": "P0-IMMEDIATE"
     },
     {
       "cve": "CVE-2024-21887",
-      "epss_score": "0.939",
+      "epss_score": "0.941",
       "percentile": 0.995,
       "remediation_priority": "P0-IMMEDIATE"
     },
